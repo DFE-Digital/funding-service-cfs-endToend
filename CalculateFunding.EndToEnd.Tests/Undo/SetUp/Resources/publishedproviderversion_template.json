@@ -1,0 +1,1161 @@
+{
+    "id": "publishedprovider-<PROVIDERID>-FY-2021-<PERIODNAME>-DSG-<VERSION>",
+    "documentType": "PublishedProviderVersion",
+    "content": {
+        "id": "publishedprovider-<PROVIDERID>-FY-2021-<PERIODNAME>-DSG-<VERSION>",
+        "fundingId": "DSG-FY-2021-<PERIODNAME>-<PROVIDERID>-<MAJOR>_<MINOR>",
+        "fundingStreamId": "DSG",
+        "fundingPeriodId": "FY-2021-<PERIODNAME>",
+        "profilePatternKeys": null,
+        "customProfiles": null,
+        "hasCustomProfiles": false,
+        "specificationId": "<SPECIFICATIONID>",
+        "templateVersion": "1.0",
+        "entityId": "publishedprovider-<PROVIDERID>-FY-2021-<PERIODNAME>-DSG",
+        "status": "<STATUS>",
+        "providerId": "<PROVIDERID>",
+        "partitionKey": "publishedprovider-<PROVIDERID>-FY-2021-<PERIODNAME>-DSG",
+        "fundingLines": [
+            {
+                "name": "Pupil Led Factors",
+                "fundingLineCode": "DSG-004",
+                "value": 670,
+                "templateLineId": 5,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Funding Through Premises and Mobility Factors",
+                "fundingLineCode": "DSG-007",
+                "value": 142,
+                "templateLineId": 6,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Provisional Schools Block Funding Excluding Growth",
+                "fundingLineCode": "DSG-020",
+                "value": 812,
+                "templateLineId": 239,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "LA Protection",
+                "fundingLineCode": "DSG-021",
+                "value": 629,
+                "templateLineId": 240,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Growth funding",
+                "fundingLineCode": "DSG-006",
+                "value": 0,
+                "templateLineId": 7,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "CSSB Pupil Led Funding",
+                "fundingLineCode": "DSG-012",
+                "value": 976,
+                "templateLineId": 23,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Funding for Historic Commitments",
+                "fundingLineCode": "DSG-013",
+                "value": 491,
+                "templateLineId": 27,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Universal Entitlement for 3 and 4 Year Olds",
+                "fundingLineCode": "DSG-014",
+                "value": 109,
+                "templateLineId": 130,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Funding for Additional Hours for working parents",
+                "fundingLineCode": "DSG-015",
+                "value": 138,
+                "templateLineId": 135,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Participation Funding for Disadvantaged 2 Year Olds",
+                "fundingLineCode": "DSG-016",
+                "value": 806,
+                "templateLineId": 140,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Funding Allocation for Early Years Pupil Premium",
+                "fundingLineCode": "DSG-017",
+                "value": 707,
+                "templateLineId": 145,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Funding Allocation for Maintained Nursery Supplement",
+                "fundingLineCode": "DSG-018",
+                "value": 986,
+                "templateLineId": 150,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Funding Allocation for Disability Access Fund",
+                "fundingLineCode": "DSG-019",
+                "value": 702,
+                "templateLineId": 155,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Schools Block before recoupment",
+                "fundingLineCode": "DSG-003",
+                "value": 1441,
+                "templateLineId": 4,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Central School Services Block",
+                "fundingLineCode": "DSG-008",
+                "value": 1467,
+                "templateLineId": 8,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Early Years Block",
+                "fundingLineCode": "DSG-009",
+                "value": 3448,
+                "templateLineId": 9,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "High Needs Block before deductions",
+                "fundingLineCode": "DSG-010",
+                "value": 2809,
+                "templateLineId": 10,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Total High Needs Block After Deductions",
+                "fundingLineCode": "DSG-011",
+                "value": 176,
+                "templateLineId": 11,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "School Block After recoupment",
+                "fundingLineCode": "DSG-005",
+                "value": 56,
+                "templateLineId": 12,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Total DSG before deductions and recoupment",
+                "fundingLineCode": "DSG-001",
+                "value": 9165,
+                "templateLineId": 2,
+                "type": "Information",
+                "distributionPeriods": null
+            },
+            {
+                "name": "Total DSG after deductions and recoupment",
+                "fundingLineCode": "DSG-002",
+                "value": 5147,
+                "templateLineId": 3,
+                "type": "Payment",
+                "distributionPeriods": [
+                    {
+                        "value": 5147,
+                        "distributionPeriodId": "FY-2021",
+                        "profilePeriods": [
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "April",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "April",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "April",
+                                "year": 2020,
+                                "occurrence": 3,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "May",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "May",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "June",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "June",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "July",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "July",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "August",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "August",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "September",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "September",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "October",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "October",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "November",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "November",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "December",
+                                "year": 2020,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "December",
+                                "year": 2020,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "January",
+                                "year": 2021,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "January",
+                                "year": 2021,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "February",
+                                "year": 2021,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "February",
+                                "year": 2021,
+                                "occurrence": 2,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "March",
+                                "year": 2021,
+                                "occurrence": 1,
+                                "profiledValue": 206,
+                                "distributionPeriodId": "FY-2021"
+                            },
+                            {
+                                "type": "CalendarMonth",
+                                "typeValue": "March",
+                                "year": 2021,
+                                "occurrence": 2,
+                                "profiledValue": 203,
+                                "distributionPeriodId": "FY-2021"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "calculations": [
+            {
+                "templateCalculationId": 15,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 16,
+                "value": 314
+            },
+            {
+                "templateCalculationId": 17,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 18,
+                "value": 706
+            },
+            {
+                "templateCalculationId": 13,
+                "value": 17
+            },
+            {
+                "templateCalculationId": 14,
+                "value": 653
+            },
+            {
+                "templateCalculationId": 19,
+                "value": 142
+            },
+            {
+                "templateCalculationId": 241,
+                "value": 319
+            },
+            {
+                "templateCalculationId": 242,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 248,
+                "value": 133
+            },
+            {
+                "templateCalculationId": 249,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 250,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 246,
+                "value": 919
+            },
+            {
+                "templateCalculationId": 247,
+                "value": 241
+            },
+            {
+                "templateCalculationId": 243,
+                "value": 629
+            },
+            {
+                "templateCalculationId": 244,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 245,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 20,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 25,
+                "value": 920
+            },
+            {
+                "templateCalculationId": 26,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 24,
+                "value": 976
+            },
+            {
+                "templateCalculationId": 28,
+                "value": 491
+            },
+            {
+                "templateCalculationId": 132,
+                "value": 804
+            },
+            {
+                "templateCalculationId": 133,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 134,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 131,
+                "value": 109
+            },
+            {
+                "templateCalculationId": 137,
+                "value": 135
+            },
+            {
+                "templateCalculationId": 138,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 139,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 136,
+                "value": 138
+            },
+            {
+                "templateCalculationId": 142,
+                "value": 894
+            },
+            {
+                "templateCalculationId": 143,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 144,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 141,
+                "value": 806
+            },
+            {
+                "templateCalculationId": 147,
+                "value": 294
+            },
+            {
+                "templateCalculationId": 148,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 149,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 146,
+                "value": 707
+            },
+            {
+                "templateCalculationId": 152,
+                "value": 889
+            },
+            {
+                "templateCalculationId": 153,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 154,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 151,
+                "value": 986
+            },
+            {
+                "templateCalculationId": 238,
+                "value": 702
+            },
+            {
+                "templateCalculationId": 31,
+                "value": 990
+            },
+            {
+                "templateCalculationId": 32,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 34,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 35,
+                "value": 333
+            },
+            {
+                "templateCalculationId": 37,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 38,
+                "value": 265
+            },
+            {
+                "templateCalculationId": 29,
+                "value": 521
+            },
+            {
+                "templateCalculationId": 237,
+                "value": 265
+            },
+            {
+                "templateCalculationId": 30,
+                "value": 502
+            },
+            {
+                "templateCalculationId": 33,
+                "value": 831
+            },
+            {
+                "templateCalculationId": 36,
+                "value": 690
+            },
+            {
+                "templateCalculationId": 65,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 66,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 67,
+                "value": 34
+            },
+            {
+                "templateCalculationId": 68,
+                "value": 611
+            },
+            {
+                "templateCalculationId": 64,
+                "value": 589
+            },
+            {
+                "templateCalculationId": 70,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 71,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 235,
+                "value": 253
+            },
+            {
+                "templateCalculationId": 236,
+                "value": 279
+            },
+            {
+                "templateCalculationId": 72,
+                "value": 355
+            },
+            {
+                "templateCalculationId": 73,
+                "value": 879
+            },
+            {
+                "templateCalculationId": 69,
+                "value": 718
+            },
+            {
+                "templateCalculationId": 75,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 76,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 77,
+                "value": 498
+            },
+            {
+                "templateCalculationId": 78,
+                "value": 964
+            },
+            {
+                "templateCalculationId": 74,
+                "value": 851
+            },
+            {
+                "templateCalculationId": 80,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 81,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 82,
+                "value": 238
+            },
+            {
+                "templateCalculationId": 83,
+                "value": 815
+            },
+            {
+                "templateCalculationId": 79,
+                "value": 273
+            },
+            {
+                "templateCalculationId": 50,
+                "value": 443
+            },
+            {
+                "templateCalculationId": 51,
+                "value": 300
+            },
+            {
+                "templateCalculationId": 52,
+                "value": 747
+            },
+            {
+                "templateCalculationId": 53,
+                "value": 517
+            },
+            {
+                "templateCalculationId": 163,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 164,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 165,
+                "value": 928
+            },
+            {
+                "templateCalculationId": 166,
+                "value": 22
+            },
+            {
+                "templateCalculationId": 162,
+                "value": 530
+            },
+            {
+                "templateCalculationId": 90,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 91,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 92,
+                "value": 228
+            },
+            {
+                "templateCalculationId": 93,
+                "value": 937
+            },
+            {
+                "templateCalculationId": 89,
+                "value": 677
+            },
+            {
+                "templateCalculationId": 95,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 96,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 97,
+                "value": 263
+            },
+            {
+                "templateCalculationId": 98,
+                "value": 239
+            },
+            {
+                "templateCalculationId": 94,
+                "value": 712
+            },
+            {
+                "templateCalculationId": 158,
+                "value": 395
+            },
+            {
+                "templateCalculationId": 175,
+                "value": 18
+            },
+            {
+                "templateCalculationId": 174,
+                "value": 326
+            },
+            {
+                "templateCalculationId": 168,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 169,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 170,
+                "value": 713
+            },
+            {
+                "templateCalculationId": 171,
+                "value": 175
+            },
+            {
+                "templateCalculationId": 167,
+                "value": 518
+            },
+            {
+                "templateCalculationId": 176,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 177,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 178,
+                "value": 491
+            },
+            {
+                "templateCalculationId": 179,
+                "value": 426
+            },
+            {
+                "templateCalculationId": 232,
+                "value": 594
+            },
+            {
+                "templateCalculationId": 182,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 183,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 180,
+                "value": 926
+            },
+            {
+                "templateCalculationId": 181,
+                "value": 937
+            },
+            {
+                "templateCalculationId": 234,
+                "value": 563
+            },
+            {
+                "templateCalculationId": 159,
+                "value": 836
+            },
+            {
+                "templateCalculationId": 161,
+                "value": 302
+            },
+            {
+                "templateCalculationId": 233,
+                "value": 853
+            },
+            {
+                "templateCalculationId": 189,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 190,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 187,
+                "value": 303
+            },
+            {
+                "templateCalculationId": 188,
+                "value": 36
+            },
+            {
+                "templateCalculationId": 186,
+                "value": 317
+            },
+            {
+                "templateCalculationId": 195,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 196,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 193,
+                "value": 969
+            },
+            {
+                "templateCalculationId": 194,
+                "value": 543
+            },
+            {
+                "templateCalculationId": 192,
+                "value": 714
+            },
+            {
+                "templateCalculationId": 185,
+                "value": 621
+            },
+            {
+                "templateCalculationId": 191,
+                "value": 132
+            },
+            {
+                "templateCalculationId": 202,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 203,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 200,
+                "value": 134
+            },
+            {
+                "templateCalculationId": 201,
+                "value": 11
+            },
+            {
+                "templateCalculationId": 199,
+                "value": 456
+            },
+            {
+                "templateCalculationId": 198,
+                "value": 333
+            },
+            {
+                "templateCalculationId": 209,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 210,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 207,
+                "value": 501
+            },
+            {
+                "templateCalculationId": 208,
+                "value": 482
+            },
+            {
+                "templateCalculationId": 206,
+                "value": 47
+            },
+            {
+                "templateCalculationId": 205,
+                "value": 648
+            },
+            {
+                "templateCalculationId": 214,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 215,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 216,
+                "value": 784
+            },
+            {
+                "templateCalculationId": 217,
+                "value": 509
+            },
+            {
+                "templateCalculationId": 213,
+                "value": 442
+            },
+            {
+                "templateCalculationId": 212,
+                "value": 725
+            },
+            {
+                "templateCalculationId": 223,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 224,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 221,
+                "value": 78
+            },
+            {
+                "templateCalculationId": 222,
+                "value": 186
+            },
+            {
+                "templateCalculationId": 220,
+                "value": 456
+            },
+            {
+                "templateCalculationId": 219,
+                "value": 345
+            },
+            {
+                "templateCalculationId": 128,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 129,
+                "value": 0
+            },
+            {
+                "templateCalculationId": 228,
+                "value": 671
+            },
+            {
+                "templateCalculationId": 229,
+                "value": 337
+            },
+            {
+                "templateCalculationId": 227,
+                "value": 988
+            },
+            {
+                "templateCalculationId": 226,
+                "value": 944
+            },
+            {
+                "templateCalculationId": 42,
+                "value": 277
+            },
+            {
+                "templateCalculationId": 156,
+                "value": 207
+            },
+            {
+                "templateCalculationId": 157,
+                "value": 437
+            },
+            {
+                "templateCalculationId": 184,
+                "value": 43
+            },
+            {
+                "templateCalculationId": 197,
+                "value": 480
+            },
+            {
+                "templateCalculationId": 204,
+                "value": 595
+            },
+            {
+                "templateCalculationId": 211,
+                "value": 315
+            },
+            {
+                "templateCalculationId": 218,
+                "value": 244
+            },
+            {
+                "templateCalculationId": 225,
+                "value": 53
+            },
+            {
+                "templateCalculationId": 40,
+                "value": 127
+            },
+            {
+                "templateCalculationId": 41,
+                "value": 626
+            },
+            {
+                "templateCalculationId": 39,
+                "value": 176
+            },
+            {
+                "templateCalculationId": 21,
+                "value": 159
+            },
+            {
+                "templateCalculationId": 22,
+                "value": 56
+            }
+        ],
+        "referenceData": [],
+        "totalFunding": 5147,
+        "majorVersion": <MAJOR>,
+        "minorVersion": <MINOR>,
+        "provider": {
+            "providerVersionId": "dsg-pipeline-test-1",
+            "providerId": "10001094",
+            "trustStatus": 0,
+            "name": "CALDERDALE METROPOLITAN BOROUGH COUNCIL",
+            "urn": "",
+            "ukprn": "<PROVIDERID>",
+            "upin": "",
+            "establishmentNumber": "",
+            "dfeEstablishmentNumber": "<ORGANISATIONGROUPID>",
+            "authority": "Calderdale",
+            "providerType": "Local Authority",
+            "providerSubType": "Local Authority",
+            "dateOpened": null,
+            "dateClosed": null,
+            "providerProfileIdType": "",
+            "laCode": "<ORGANISATIONGROUPID>",
+            "navVendorNo": "",
+            "crmAccountId": "",
+            "legalName": "",
+            "status": "Open",
+            "phaseOfEducation": "",
+            "reasonEstablishmentOpened": "",
+            "reasonEstablishmentClosed": "",
+            "successor": "",
+            "trustName": "",
+            "trustCode": "",
+            "town": "HALIFAX",
+            "postcode": "HX1 1UJ",
+            "localAuthorityName": "Calderdale",
+            "companiesHouseNumber": "",
+            "groupIdNumber": "",
+            "rscRegionName": "",
+            "rscRegionCode": "",
+            "governmentOfficeRegionName": "",
+            "governmentOfficeRegionCode": "",
+            "districtName": "",
+            "districtCode": "",
+            "wardName": "",
+            "wardCode": "",
+            "censusWardName": "",
+            "censusWardCode": "",
+            "middleSuperOutputAreaName": "",
+            "middleSuperOutputAreaCode": "",
+            "lowerSuperOutputAreaName": "",
+            "lowerSuperOutputAreaCode": "",
+            "parliamentaryConstituencyName": "",
+            "parliamentaryConstituencyCode": "",
+            "countryCode": "",
+            "countryName": "",
+            "localGovernmentGroupTypeCode": null,
+            "localGovernmentGroupTypeName": null
+        },
+        "predecessors": null,
+        "variationReasons": null,
+        "errors": null,
+        "HasErrors": false,
+        "jobId": "job-<CORRELATIONID>",
+        "correlationId": "<CORRELATIONID>",
+        "fundingLineOverPayments": null,
+        "version": <VERSION>,
+        "date": "<NOW>",
+        "author": {
+            "id": "unknown",
+            "name": "unknown"
+        },
+        "comment": "Add by system because published provider doesn't already exist",
+        "publishStatus": "APPROVED"
+    },
+    "createdAt": "<NOW>",
+    "updatedAt": "<NOW>",
+    "deleted": false
+}

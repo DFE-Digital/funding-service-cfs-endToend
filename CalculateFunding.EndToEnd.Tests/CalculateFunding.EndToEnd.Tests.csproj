@@ -1,0 +1,93 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6</TargetFramework>
+
+    <IsPackable>false</IsPackable>
+
+    <LangVersion>8</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="appsettings.json" />
+    <None Remove="Resources\1001349.yaml" />
+    <None Remove="Resources\1221999.yaml" />
+    <None Remove="Resources\1619-end2end-2022-05-03-197.json" />
+    <None Remove="Resources\1780200.yaml" />
+    <None Remove="Resources\2223_1619_Students_25032022.v51.v8.xlsx" />
+    <None Remove="Resources\AS-1619-1619-001.json" />
+    <None Remove="Resources\AY-PSG-TotalAllocation.json" />
+    <None Remove="Resources\defaultOrganisationGroupings.json" />
+    <None Remove="Resources\DSG Rate and Baselines data for End To End.xlsx" />
+    <None Remove="Resources\dsg-end2end-2019-09-18.json" />
+    <None Remove="Resources\FundingTemplate-1619-1.0.json" />
+    <None Remove="Resources\FundingTemplate-DSG-1.0.json" />
+    <None Remove="Resources\FundingTemplate-PSG-1.0.json" />
+    <None Remove="Resources\FY-DSG-DSG-002.json" />
+    <None Remove="Resources\PE and Sports Grant Data End To End Upload 2019.09.17.xlsx" />
+    <None Remove="Resources\psg-end2end-2021-04-08-02.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.4.2" />
+    <PackageReference Include="FluentAssertions" Version="5.9.0" />
+    <PackageReference Include="FormatWith" Version="2.2.1" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="3.0.0" />
+    <PackageReference Include="Microsoft.Azure.Cosmos" Version="3.9.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="3.1.4" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="3.1.4" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="3.0.1" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="16.0.1" />
+    <PackageReference Include="MSTest.TestAdapter" Version="1.4.0" />
+    <PackageReference Include="MSTest.TestFramework" Version="1.4.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    <PackageReference Include="Polly" Version="7.1.1" />
+    <PackageReference Include="RestSharp" Version="106.11.4" />
+    <PackageReference Include="RestSharp.Serializers.SystemTextJson" Version="106.11.4" />
+    <PackageReference Include="YamlDotNet" Version="6.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CalculateFunding.EndToEnd.TestSupport\CalculateFunding.EndToEnd.TestSupport.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\1001349.yaml" />
+    <EmbeddedResource Include="Resources\1221999.yaml" />
+    <EmbeddedResource Include="Resources\1619-end2end-2022-05-03-197.json" />
+    <EmbeddedResource Include="Resources\1780200.yaml" />
+    <EmbeddedResource Include="Resources\2223_1619_Students_25032022.v51.v8.xlsx" />
+    <EmbeddedResource Include="Resources\AS-1619-1619-001.json" />
+    <EmbeddedResource Include="Resources\AY-PSG-TotalAllocation.json" />
+    <EmbeddedResource Include="Resources\defaultOrganisationGroupings.json" />
+    <EmbeddedResource Include="Resources\DSG Rate and Baselines data for End To End.xlsx" />
+    <EmbeddedResource Include="Resources\dsg-end2end-2019-09-18.json" />
+    <EmbeddedResource Include="Resources\FundingTemplate-1619-1.0.json" />
+    <EmbeddedResource Include="Resources\FundingTemplate-DSG-1.0.json">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\FundingTemplate-PSG-1.0.json" />
+    <EmbeddedResource Include="Resources\FY-DSG-DSG-002.json" />
+    <EmbeddedResource Include="Resources\PE and Sports Grant Data End To End Upload 2019.09.17.xlsx" />
+    <EmbeddedResource Include="Resources\psg-end2end-2021-04-08-02.json" />
+    <EmbeddedResource Include="Undo\SetUp\Resources\publishedproviderversion_template.json" />
+    <EmbeddedResource Include="Undo\SetUp\Resources\publishedprovider_template.json" />
+    <None Remove="Undo\Data\Resources\publishedfunding_template.json" />
+    <EmbeddedResource Include="Undo\SetUp\Resources\publishedfunding_template.json" />
+    <None Remove="Undo\Data\Resources\publishedfundingversion_template.json" />
+    <EmbeddedResource Include="Undo\SetUp\Resources\publishedfundingversion_template.json" />
+    <None Remove="Undo\Data\Resources\testrun_hard_delete_1.json" />
+    <EmbeddedResource Include="Undo\SetUp\Resources\testrun_hard_delete.json" />
+    <None Remove="Undo\Data\Resources\testrun_hard_delete_2.json" />
+    <None Remove="Undo\Data\Resources\testrun_soft_delete_1.json" />
+    <EmbeddedResource Include="Undo\SetUp\Resources\testrun_soft_delete.json" />
+    <None Remove="Undo\Data\Resources\testrun_soft_delete_2.json" />
+  </ItemGroup>
+
+</Project>
