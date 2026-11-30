@@ -1,0 +1,388 @@
+{
+  "specificationId" : "HD_1-SPECID",
+  "forCorrelationId" : "HD_1-CID_2",
+  "periodName" : "HD_1-FP",
+  "isHardDelete" : true,
+  "correlationIds" : [
+    {
+      "correlationId" : "HD_1-CID_1",
+      "publishedFundingVersions" : [
+        {
+          "provider" : {
+            "id" : "HD_1-PID2",
+            "organisationCode" : "HD_1-OC2"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID3",
+            "organisationCode" : "HD_1-OC3"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          }
+        }
+      ],
+      "publishedProviderVersions" : [
+        {
+          "provider" : {
+            "id" : "HD_1-PID2",
+            "organisationCode" : "HD_1-OC2"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          },
+          "status" : "Released"
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID3",
+            "organisationCode" : "HD_1-OC3"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          }
+        }
+      ]
+    },
+    {
+      "correlationId" : "HD_1-CID_2",
+      "publishedFunding" : [
+        {
+          "provider" : {
+            "id" : "HD_1-PID1",
+            "organisationCode" : "HD_1-OC1"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID2",
+            "organisationCode" : "HD_1-OC2"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 1,
+            "version" : 2
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID3",
+            "organisationCode" : "HD_1-OC3"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 1,
+            "version" : 2
+          }
+        }
+      ],
+      "publishedFundingVersions" : [
+        {
+          "provider" : {
+            "id" : "HD_1-PID1",
+            "organisationCode" : "HD_1-OC1"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID2",
+            "organisationCode" : "HD_1-OC2"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 1,
+            "version" : 2
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID3",
+            "organisationCode" : "HD_1-OC3"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 1,
+            "version" : 2
+          }
+        }
+      ],
+      "publishedProviders" : [
+        {
+          "provider" : {
+            "id" : "HD_1-PID1",
+            "organisationCode" : "HD_1-OC1"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID2",
+            "organisationCode" : "HD_1-OC2"
+          },
+          "current" : {
+            "major" : 1,
+            "minor" : 0
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID3",
+            "organisationCode" : "HD_1-OC3"
+          },
+          "current" : {
+            "major" : 1,
+            "minor" : 0
+          }
+        }
+      ],
+      "publishedProviderVersions" : [
+        {
+          "provider" : {
+            "id" : "HD_1-PID1",
+            "organisationCode" : "HD_1-OC2"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 0,
+            "version" : 1
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID2",
+            "organisationCode" : "HD_1-OC2"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 1,
+            "version" : 2
+          }
+        },
+        {
+          "provider" : {
+            "id" : "HD_1-PID3",
+            "organisationCode" : "HD_1-OC3"
+          },
+          "version" : {
+            "major" : 1,
+            "minor" : 1,
+            "version" : 2
+          }
+        }
+      ]
+    }
+  ],
+  "expectedDocuments" : {
+    "publishedFunding" : [
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID1",
+          "organisationCode" : "HD_1-OC1"
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID2",
+          "organisationCode" : "HD_1-OC2"
+        },
+        "current" : {
+          "major" : 1,
+          "minor" : 0
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID3",
+          "organisationCode" : "HD_1-OC3"
+        },
+        "current" : {
+          "major" : 1,
+          "minor" : 0
+        }
+      }
+    ],
+    "publishedFundingVersions" : [
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID1",
+          "organisationCode" : "HD_1-OC1"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      },
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID2",
+          "organisationCode" : "HD_1-OC2"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 1,
+          "version" : 2
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID2",
+          "organisationCode" : "HD_1-OC2"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      },
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID3",
+          "organisationCode" : "HD_1-OC3"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 1,
+          "version" : 2
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID3",
+          "organisationCode" : "HD_1-OC3"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      }
+    ],
+    "publishedProviders" : [
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID1",
+          "organisationCode" : "HD_1-OC1"
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID2",
+          "organisationCode" : "HD_1-OC2"
+        },
+        "current" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        },
+        "released" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID3",
+          "organisationCode" : "HD_1-OC3"
+        },
+        "current" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      }
+    ],
+    "publishedProviderVersions" : [
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID1",
+          "organisationCode" : "HD_1-OC2"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID2",
+          "organisationCode" : "HD_1-OC2"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      },
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID2",
+          "organisationCode" : "HD_1-OC2"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 1,
+          "version" : 2
+        }
+      },
+      {
+        "hardDeleted" : true,
+        "provider" : {
+          "id" : "HD_1-PID3",
+          "organisationCode" : "HD_1-OC3"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 1,
+          "version" : 2
+        }
+      },
+      {
+        "provider" : {
+          "id" : "HD_1-PID3",
+          "organisationCode" : "HD_1-OC3"
+        },
+        "version" : {
+          "major" : 1,
+          "minor" : 0,
+          "version" : 1
+        }
+      }
+    ]
+  }
+}

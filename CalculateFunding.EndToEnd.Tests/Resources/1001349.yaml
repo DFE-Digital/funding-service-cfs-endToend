@@ -1,0 +1,119 @@
+description: Rates and baselines for DSG e2e																		
+tableDefinitions:
+- id: '1001350'
+  name: Rates and baselines																		
+  description: Rates and baselines for DSG e2e						
+  fieldDefinitions:
+  - id: '1001353'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001354'
+    name: PUF
+    identifierFieldType:
+    matchExpression: 
+    description: NFF Schools Block Primary Unit of Funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001355'
+    name: SUF
+    identifierFieldType:
+    matchExpression: 
+    description: NFF Schools Block Seconday Unit of Funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001356'
+    name: Schools Block Premises and Mobility Factor
+    identifierFieldType:
+    matchExpression: 
+    description: NFF Schools Block Premises and Mobility Factor
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001357'
+    name: CSSB Unit of Funding
+    identifierFieldType:
+    matchExpression: 
+    description: NFF CSSB Unit of Funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '1001358'
+    name: CSSB Historic Commitments
+    identifierFieldType:
+    matchExpression: 
+    description: NFF CSSB Historic Commitments
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001359'
+    name: Early Years 3-4 Year Old Rate
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years 3-4 Year Old Rate
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001360'
+    name: Early Years 2 Year Old Rate
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years 2 Year Old Rate
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001361'
+    name: Early Years NMSS Rate
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years NMSS Rate
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001362'
+    name: High Needs Baseline
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Baseline
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1001363'
+    name: High Needs Basic Entitlement Rate Inc ACA
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Basic Entitlement Rate Inc ACA
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+id: '1001349'
+name: Rates and baselines e2e
+fundingStreamId: DSG

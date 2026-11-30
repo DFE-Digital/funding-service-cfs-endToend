@@ -1,0 +1,38 @@
+name: $(Date:yyyyMMdd)$(rev:.r)
+
+trigger:
+- master
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+ - name: vstsFeed
+   value: 'ecf37bc0-472b-47bf-91e3-6774809fd194'
+ - group: 'Dotnet Core SDK Version'
+
+steps:
+- task: UseDotNet@2
+  displayName: 'Use .NET Core sdk $(DotnetCoreSdkVersionNet6)'
+  inputs:
+    version: $(DotnetCoreSdkVersionNet6)
+
+- task: NuGetToolInstaller@1
+  displayName: Nuget Install
+  inputs:
+    versionSpec:
+    
+- task: DotNetCoreCLI@2
+  displayName: Restore
+  inputs:
+    command: 'restore'
+    projects: '**/*.csproj'
+    feedsToUse: 'select'
+    vstsFeed: '$(vstsFeed)'
+
+- task: DotNetCoreCLI@2
+  displayName: Build
+  inputs:
+    command: 'build'
+    projects: '**/*.csproj'
+    arguments: '--configuration Release'
